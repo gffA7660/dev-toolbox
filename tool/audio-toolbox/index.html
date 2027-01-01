@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="../../">
+<title>音频工具箱（裁剪 / 静音 / 响度 / 循环点） - 在线免费使用 | 开发者工具盒 Dev Toolbox</title>
+<meta name="description" content="纯前端解码 MP3 / OGG / WAV：波形预览、起止裁剪、自动去静音、淡入淡出、响度统一、循环点估算、预览播放、导出 WAV 与批量重命名。 面向美术、音效、程序，输入：音频文件 + 裁剪 / 淡入淡出 / 响度参数；输出：处理后的 WAV · 波形与时长 · 循环点。纯前端本地运行，无需登录、不上传文件、可离线，免费使用。">
+<meta name="application-name" content="Dev Toolbox">
+<meta name="robots" content="index,follow">
+<meta name="color-scheme" content="light dark">
+<meta name="keywords" content="游戏开发,独立游戏,数值策划,概率模拟,文本对话,精灵图,像素画,调色板,音频工具,地图生成,开发者工具盒,Dev Toolbox">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="开发者工具盒 Dev Toolbox">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="音频工具箱（裁剪 / 静音 / 响度 / 循环点） - 在线免费使用 | 开发者工具盒 Dev Toolbox">
+<meta property="og:description" content="纯前端解码 MP3 / OGG / WAV：波形预览、起止裁剪、自动去静音、淡入淡出、响度统一、循环点估算、预览播放、导出 WAV 与批量重命名。 面向美术、音效、程序，输入：音频文件 + 裁剪 / 淡入淡出 / 响度参数；输出：处理后的 WAV · 波形与时长 · 循环点。纯前端本地运行，无需登录、不上传文件、可离线，免费使用。">
+<meta property="og:image" content="https://gffa7660.github.io/dev-toolbox/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="开发者工具盒 Dev Toolbox：67 个本地运行的免费工具">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="音频工具箱（裁剪 / 静音 / 响度 / 循环点） - 在线免费使用 | 开发者工具盒 Dev Toolbox">
+<meta name="twitter:description" content="纯前端解码 MP3 / OGG / WAV：波形预览、起止裁剪、自动去静音、淡入淡出、响度统一、循环点估算、预览播放、导出 WAV 与批量重命名。 面向美术、音效、程序，输入：音频文件 + 裁剪 / 淡入淡出 / 响度参数；输出：处理后的 WAV · 波形与时长 · 循环点。纯前端本地运行，无需登录、不上传文件、可离线，免费使用。">
+<meta name="twitter:image" content="https://gffa7660.github.io/dev-toolbox/assets/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "音频工具箱（裁剪 / 静音 / 响度 / 循环点）",
+  "alternateName": "音频工具箱",
+  "description": "纯前端解码 MP3 / OGG / WAV：波形预览、起止裁剪、自动去静音、淡入淡出、响度统一、循环点估算、预览播放、导出 WAV 与批量重命名。 面向美术、音效、程序，输入：音频文件 + 裁剪 / 淡入淡出 / 响度参数；输出：处理后的 WAV · 波形与时长 · 循环点。纯前端本地运行，无需登录、不上传文件、可离线，免费使用。",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript 和现代浏览器",
+  "inLanguage": "zh-CN",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "url": "https://gffa7660.github.io/dev-toolbox/tool/audio-toolbox/",
+  "isPartOf": {
+    "@type": "WebApplication",
+    "name": "开发者工具盒 Dev Toolbox"
+  }
+}
+</script>
+<meta name="theme-color" content="#EDEFF2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="assets/css/app.css">
+
+
+
+
+
+<link rel="canonical" href="https://gffa7660.github.io/dev-toolbox/tool/audio-toolbox/">
+<meta property="og:url" content="https://gffa7660.github.io/dev-toolbox/tool/audio-toolbox/">
+</head>
+<body class="home-view">
+<div id="seoFallback" class="seo-fallback">
+  <p class="sf-kicker">开发者工具盒 Dev Toolbox · 美术音频</p>
+  <h1>音频工具箱（裁剪 / 静音 / 响度 / 循环点）</h1>
+  <p class="sf-lead">纯前端解码 MP3 / OGG / WAV：波形预览、起止裁剪、自动去静音、淡入淡出、响度统一、循环点估算、预览播放、导出 WAV 与批量重命名。</p>
+  <p><strong>面向岗位：</strong>美术、音效、程序　<strong>用途：</strong>音频处理　<strong>运行方式：</strong>浏览器本地运行，无需登录、不上传文件、可离线</p>
+  <h2>输入与输出</h2>
+  <ul><li><strong>输入：</strong>音频文件 + 裁剪 / 淡入淡出 / 响度参数</li><li><strong>输出：</strong>处理后的 WAV · 波形与时长 · 循环点</li></ul>
+  <h2>使用提示</h2>
+  <ul><li>所有音频都在浏览器本地解码，不会上传；支持一次选择多个音频文件。</li><li>“自动去头尾静音”按阈值找出有声区间；响度统一以峰值 / RMS 为目标增益。</li><li>循环点估算会在后半段搜索波形最相似的位置；批量导出按重命名模板生成文件名。</li></ul>
+  <p><a href="index.html#/tool/audio-toolbox">打开在线工具</a>（正常加载后会自动进入此工具；若未自动跳转可点此链接）</p>
+  <h2>同分类工具</h2>
+  <ul><li><a href="tool/color-convert/">颜色格式互转（HEX/RGB/HSL+透明）</a> — HEX / RGB / HSL / HSV 与透明度实时互转，带取色器、棋盘格透明预览。</li><li><a href="tool/palette-gen/">调色板生成器</a> — 根据主色生成邻近色、互补色、分裂互补、三角色、四角色与明度阶梯。</li><li><a href="tool/sprite-frame/">精灵图 Tile 帧坐标计算器</a> — 帧序号 → 精灵图上 x、y 坐标，支持边距、间距、行数预览与批量导出 JSON。</li><li><a href="tool/anim-duration/">动画时长计算器（帧数+帧率）</a> — 帧数 + 帧率反推动画总时长、单帧间隔，也支持按目标时长反推所需帧数。</li><li><a href="tool/contrast-check/">颜色对比度校验器</a> — 检测文字与背景的对比度，判断 WCAG AA / AAA 是否达标，并给出可用替代色。</li><li><a href="tool/gradient-gen/">多色渐变代码生成器</a> — 添加多个色标与位置，实时预览渐变，输出 CSS / GLSL / WGSL / Unity HLSL 着色器与 JSON。</li></ul>
+</div>
+
+<!-- ===== 顶栏：品牌 + ≡ 菜单 + 标签页 + 右侧控制（合并成一行） ===== -->
+<header class="menubar">
+  <div class="mb-left">
+    <a class="mb-brand" href="./" title="回到工具箱首页" data-nav="home"><i></i>DEV TOOLBOX</a>
+    <div class="menu-item main-menu" data-menu="main">
+      <button class="menu-btn menu-toggle" id="mainMenuBtn" title="菜单：导航、界面、标签页与帮助">≡ 菜单</button>
+      <div class="menu-drop main-menu-drop">
+        <div class="menu-label">导航</div>
+        <button data-act="home">回到工具箱首页</button>
+        <button data-act="palette">命令面板 <kbd>Ctrl K</kbd></button>
+        <button data-act="home-fav">打开收藏夹</button>
+        <div class="msep"></div>
+        <div class="menu-label">界面与标签页</div>
+        <button data-act="fullscreen">进入 / 退出全屏</button>
+        <button data-act="focus">专注模式（隐藏侧栏）</button>
+        <button data-act="toggle-insp">折叠 / 展开右侧信息栏</button>
+        <button data-act="reset-layout">重置分栏宽度</button>
+        <div class="msep"></div>
+        <button data-act="close-tab">关闭当前标签页</button>
+        <button data-act="close-others">关闭其他标签页</button>
+        <button data-act="close-all">关闭全部工具标签页</button>
+        <div class="msep"></div>
+        <div class="menu-label">帮助与离线</div>
+        <button data-act="shortcuts">快捷键一览</button>
+        <button data-act="guide">使用说明</button>
+        <button data-act="install-pwa">安装到桌面 / 离线使用</button>
+        <button data-act="about">关于开发者工具盒</button>
+      </div>
+    </div>
+  </div>
+  <div class="mb-tabs" id="mbTabs" role="tablist" aria-label="打开的标签页"></div>
+  <div class="mb-right">
+    <button class="tb-search" id="openPalette" title="打开命令面板（Ctrl + K）" aria-label="搜索工具与命令">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <span>搜索工具与命令</span>
+      <kbd>Ctrl K</kbd>
+    </button>
+    <button class="style-pill" id="stylePill" title="切换界面风格（默认 / 蓝图键帽）"><span id="styleIcon"></span><span id="styleText">默认</span></button>
+    <button class="theme-pill" id="themePill" title="切换当前风格的明亮 / 黑暗"><span id="themeIcon"></span><span id="themeText">明亮</span><i></i></button>
+    <button class="win" id="btnInsp" title="折叠 / 展开右侧信息栏" aria-label="折叠或展开右侧信息栏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></svg></button>
+    <button class="win" id="btnFocus" title="专注模式（隐藏左右侧栏）"></button>
+    <button class="win" id="btnFull" title="全屏显示（Esc 退出；浏览器 F11 保留）"></button>
+    <button class="win" id="btnHelp" title="快捷键一览">?</button>
+  </div>
+</header>
+
+<!-- ===== 工作区 ===== -->
+<div class="workspace" id="ws">
+  <aside class="panel explorer" id="explorer">
+    <div class="panel-head">工具导航<span>EXPLORER</span></div>
+    <div class="tree" id="tree"></div>
+  </aside>
+  <div class="splitter" id="splitLeft" title="拖动调节工具导航宽度，双击恢复默认"></div>
+
+  <main class="viewport" id="viewport">
+    <section class="mobile-gate" id="mobileGate" hidden aria-live="polite">
+      <div class="mg-card">
+        <div class="mg-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg></div>
+        <h2 id="mgTitle">此工具请在电脑上使用</h2>
+        <p id="mgDesc">这个工具是为桌面工作区设计的，手机屏幕上表格和画布会挤在一起。把链接发到电脑上打开，体验会完整很多。</p>
+        <div class="mg-actions">
+          <button class="btn primary" id="mgCopy" type="button">复制此工具链接</button>
+          <a class="btn" href="./" data-nav="home" id="mgHome">返回全部工具</a>
+        </div>
+        <p class="mg-note">无需安装，参数自动保存在本机浏览器；链接已直接指向该工具。</p>
+      </div>
+    </section>
+    <div class="vp-body" id="vpBody"></div>
+  </main>
+
+  <div class="splitter" id="splitRight" title="拖动调节信息栏宽度，双击恢复默认"></div>
+  <aside class="panel inspector" id="inspector"></aside>
+</div>
+
+<!-- ===== 状态栏 ===== -->
+<div class="statusbar">
+  <span class="ok" id="stWhere">全部工具</span>
+  <span class="st-tool" id="stTools">67 个工具</span>
+  <div class="right"><span>本地运行 · 文件不上传 · 无需登录 · 可离线</span></div>
+</div>
+
+<!-- ===== 命令面板 ===== -->
+<div class="cmdk-overlay" id="palette">
+  <div class="cmdk" role="dialog" aria-label="命令面板">
+    <div class="cmdk-in">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input type="text" id="paletteInput" placeholder="搜索工具名称、用途、岗位，或输入命令…" autocomplete="off" spellcheck="false">
+      <span class="cmdk-scope" id="paletteScope">全部工具</span>
+    </div>
+    <div class="cmdk-list" id="paletteList"></div>
+    <div class="cmdk-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> 选择</span><span><kbd>Enter</kbd> 打开</span><span><kbd>Esc</kbd> 关闭</span><span style="margin-left:auto" id="paletteCount">共 67 个工具</span></div>
+  </div>
+</div>
+
+<!-- ===== 通用弹窗 ===== -->
+<div class="modal-overlay" id="modal">
+  <div class="modal" role="dialog">
+    <div class="modal-h"><span id="modalTitle">提示</span><button class="btn sm ghost" id="modalClose">关闭</button></div>
+    <div class="modal-b" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/registry.js"></script>
+<script src="assets/js/core.js"></script>
+</body>
+</html>

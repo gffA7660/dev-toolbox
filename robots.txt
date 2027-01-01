@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gffa7660.github.io/dev-toolbox/sitemap.xml
